@@ -11,6 +11,14 @@ Everything in this section is pending the next tagged release. Add entries here
 as work lands on `main`, then move them under the new version heading when the
 release is cut (see `AGENTS.md` → Releasing).
 
+### Security
+
+- Dev dependencies only (the published package is unaffected): refreshed the
+  lockfile to `cross-spawn` 7.1.2 and `minimatch` 11.0.13 (via `eslint` 10.17.0
+  and `typescript-eslint` 8.76.0), resolving Dependabot alerts for
+  Windows command/argument injection in `cross-spawn` and ReDoS /
+  `escape()` issues in `minimatch`.
+
 ## [0.9.1] - 2026-11-13
 
 Example update only; the published library is unchanged from 0.9.0.
