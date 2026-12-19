@@ -19,6 +19,14 @@ release is cut (see `AGENTS.md` → Releasing).
   Windows command/argument injection in `cross-spawn` and ReDoS /
   `escape()` issues in `minimatch`.
 
+### Changed
+
+- Development dependencies: `milsymbol` 3.0.6 (the version the catalogs and
+  rendering tests are checked against), `prettier` 3.10.2,
+  `eslint-config-prettier` 10.2.0, `acorn` 8.19.2, and `@types/node` 26.6.12.
+  The regenerated catalog's contents are unchanged; only its recorded milsymbol
+  version moved. The `examples/civil-airliner` page now loads milsymbol 3.0.6.
+
 ## [0.9.1] - 2026-11-13
 
 Example update only; the published library is unchanged from 0.9.0.
