@@ -11,6 +11,12 @@ Everything in this section is pending the next tagged release. Add entries here
 as work lands on `main`, then move them under the new version heading when the
 release is cut (see `AGENTS.md` → Releasing).
 
+## [0.9.2] - 2026-12-19
+
+Maintenance release. The library's behavior is unchanged from 0.9.1; the only
+change in the published code is `CATALOG_SOURCE.version`, which now reads
+`"3.0.6"`.
+
 ### Security
 
 - Dev dependencies only (the published package is unaffected): refreshed the
@@ -26,6 +32,11 @@ release is cut (see `AGENTS.md` → Releasing).
   `eslint-config-prettier` 10.2.0, `acorn` 8.19.2, and `@types/node` 26.6.12.
   The regenerated catalog's contents are unchanged; only its recorded milsymbol
   version moved. The `examples/civil-airliner` page now loads milsymbol 3.0.6.
+- The civil-airliner example loads `milsymbol-sidc@0.9.2` from the CDN.
+
+### Tooling
+
+- CI: `actions/setup-node` 7.2.0.
 
 ## [0.9.1] - 2026-11-13
 
@@ -379,7 +390,8 @@ Initial release: a fluent TypeScript builder for MIL-STD-2525E numeric
 - GitHub Actions workflow to auto-publish to npm on release, using npm trusted
   publishing (OIDC) with provenance.
 
-[Unreleased]: https://github.com/psylsph/milsymbol-sidc/compare/v0.9.1...HEAD
+[Unreleased]: https://github.com/psylsph/milsymbol-sidc/compare/v0.9.2...HEAD
+[0.9.2]: https://github.com/psylsph/milsymbol-sidc/releases/tag/v0.9.2
 [0.9.1]: https://github.com/psylsph/milsymbol-sidc/releases/tag/v0.9.1
 [0.9.0]: https://github.com/psylsph/milsymbol-sidc/releases/tag/v0.9.0
 [0.8.0]: https://github.com/psylsph/milsymbol-sidc/releases/tag/v0.8.0
